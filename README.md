@@ -181,6 +181,13 @@ The Supplementary Material of the paper (Section S3) derives the model step by s
 - Every ribbon of a level is assumed to carry the same force F/N. The torque balance of Eq. 2 of the paper (off-centred patterns) is not implemented.
 - Only one pulling point and horizontal slices are supported.
 
+## Acknowledgments
+
+This work was made possible by the support of:
+
+- **ANR 2ndSkin** (Agence Nationale de la Recherche), carried out in the Mecawet group at the PMMH Laboratory (ESPCI Paris).
+- **LiCER**, funded by the MSCA COFUND programme with the Institute for Advanced Studies (IAS) of the University of Luxembourg, carried out in the ESMP lab at the University of Luxembourg.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
